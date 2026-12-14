@@ -1,34 +1,15 @@
 # ProChat
 
-ProChat builds local-first AI tools for memory, context, and controlled execution.
+**Your AI evolves. Your knowledge stays yours.**
 
-[Visit prochat.tools](https://prochat.tools)
+We build tools that help AI agents work with the knowledge you already have. Keep your decisions and context when you switch AI tools.
 
-## Product family
+## Products
 
-### [Evermind](https://prochat.tools/evermind)
+- [Evermind](https://prochat.tools/evermind) · **In development.** Keep knowledge, decisions, and their sources in a readable, portable memory system.
+- [Nevermind](https://prochat.tools/nevermind) · **In development.** Give supported AI workflows the context they need and let them work with tools you authorize.
+- [Mastermind](https://github.com/prochattools/mastermind) · **Available.** A self-hosted MCP workbench that connects compatible AI clients to approved files, repositories, and operations.
 
-Human-owned AI memory. Capture · Review · Retrieve.
+Each product can be used independently.
 
-Evermind is free, local-first, and portable. It helps people keep useful memory
-clear, inspectable, and under their own control.
-
-### [Nevermind](https://prochat.tools/nevermind)
-
-Nevermind turns memory into working context.
-
-Nevermind is the paid context layer for bringing relevant memory into the AI
-tools and tasks you already use.
-
-### [Mastermind](https://prochat.tools/mastermind)
-
-Mastermind turns vague intentions into controlled execution.
-
-It reasons across authorized project context, delegates bounded work, and
-validates what changed while you stay in control.
-
-Think with your best model. Execute with a cheaper one.
-
-## Direction
-
-Evermind remembers. Nevermind brings context. Mastermind directs the work.
+[ProChat website](https://prochat.tools) · [LinkedIn](https://www.linkedin.com/company/prochattools/)
